@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Network | Enterprise Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <input type="checkbox" id="theme-toggle" class="toggle-checkbox">
+    
+    <!-- Tab Navigation -->
+    <input type="radio" name="tabs" id="tab-dashboard" class="tab-input" checked>
+    <input type="radio" name="tabs" id="tab-analytics" class="tab-input">
+    <input type="radio" name="tabs" id="tab-users" class="tab-input">
+    <input type="radio" name="tabs" id="tab-reports" class="tab-input">
+    <input type="radio" name="tabs" id="tab-settings" class="tab-input">
+    
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">N</div>
+                <div class="logo-text">Nebula Network</div>
+            </div>
+            
+            <nav class="nav-links">
+                <label for="tab-dashboard" class="nav-link">Dashboard</label>
+                <label for="tab-analytics" class="nav-link">Analytics</label>
+                <label for="tab-users" class="nav-link">Users</label>
+                <label for="tab-reports" class="nav-link">Reports</label>
+                <label for="tab-settings" class="nav-link">Settings</label>
+            </nav>
+            
+            <div class="theme-toggle">
+                <span>Dark Mode</span>
+                <label class="toggle-label">
+                    <input type="checkbox" id="theme-switch" class="toggle-checkbox">
+                    <span class="toggle-slider"></span>
+                </label>
+            </div>
+        </div>
+    </header>
+    
+    <main class="container">
+        <!-- Dashboard Section -->
+        <section id="section-dashboard" class="section active">
+            <div class="section-header">
+                <h1>Dashboard Overview</h1>
+                <p>Welcome back, Administrator. Here's what's happening today.</p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Revenue</h3>
+                        <div class="card-icon primary">
+                            <i>💰</i>
+                        </div>
+                    </div>
+                    <div class="card-value">$124,560</div>
+                    <div class="card-label">+12.5% from last month</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill primary" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Users</h3>
+                        <div class="card-icon accent">
+                            <i>👥</i>
+                        </div>
+                    </div>
+                    <div class="card-value">8,742</div>
+                    <div class="card-label">+342 this week</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill accent" style="width: 68%"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Growth</h3>
+                        <div class="card-icon primary">
+                            <i>📈</i>
+                        </div>
+                    </div>
+                    <div class="card-value">24.8%</div>
+                    <div class="card-label">Quarterly performance</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill primary" style="width: 82%"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Engagement</h3>
+                        <div class="card-icon accent">
+                            <i>🔥</i>
+                        </div>
+                    </div>
+                    <div class="card-value">64.2%</div>
+                    <div class="card-label">Active users rate</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill accent" style="width: 64%"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Tasks</h3>
+                        <div class="card-icon primary">
+                            <i>✅</i>
+                        </div>
+                    </div>
+                    <div class="card-value">42/58</div>
+                    <div class="card-label">Completed this week</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill primary" style="width: 72%"></div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Performance</h3>
+                        <div class="card-icon accent">
+                            <i>⚡</i>
+                        </div>
+                    </div>
+                    <div class="card-value">98.6%</div>
+                    <div class="card-label">System uptime</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill accent" style="width: 98%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Analytics Section -->
+        <section id="section-analytics" class="section">
+            <div class="section-header">
+                <h1>Analytics</h1>
+                <p>Detailed insights and performance metrics</p>
+            </div>
+            
+            <div class="analytics-grid">
+                <div>
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <h3>Revenue Trends</h3>
+                            <span>Last 6 months</span>
+                        </div>
+                        <div class="chart">
+                            <div class="bar" style="height: 70%">
+                                <div class="bar-label">Jan</div>
+                            </div>
+                            <div class="bar" style="height: 85%">
+                                <div class="bar-label">Feb</div>
+                            </div>
+                            <div class="bar" style="height: 65%">
+                                <div class="bar-label">Mar</div>
+                            </div>
+                            <div class="bar" style="height: 90%">
+                                <div class="bar-label">Apr</div>
+                            </div>
+                            <div class="bar" style="height: 95%">
+                                <div class="bar-label">May</div>
+                            </div>
+                            <div class="bar" style="height: 100%">
+                                <div class="bar-label">Jun</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <h3>User Growth</h3>
+                            <span>Year to date</span>
+                        </div>
+                        <div class="line-chart">
+                            <div class="line-path"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon primary">
+                            <i>👥</i>
+                        </div>
+                        <div class="metric-info">
+                            <div class="metric-value">8,742</div>
+                            <div class="metric-label">Total Users</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-icon accent">
+                            <i>📱</i>
+                        </div>
+                        <div class="metric-info">
+                            <div class="metric-value">64%</div>
+                            <div class="metric-label">Mobile Users</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-icon primary">
+                            <i>🔄</i>
+                        </div>
+                        <div class="metric-info">
+                            <div class="metric-value">42.5%</div>
+                            <div class="metric-label">Retention Rate</div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-icon accent">
+                            <i>⏱️</i>
+                        </div>
+                        <div class="metric-info">
+                            <div class="metric-value">3.2min</div>
+                            <div class="metric-label">Avg. Session</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Users Section -->
+        <section id="section-users" class="section">
+            <div class="section-header">
+                <h1>User Management</h1>
+                <p>Manage your organization's users and permissions</p>
+            </div>
+            
+            <div class="users-grid">
+                <div class="user-card">
+                    <div class="user-avatar">AJ</div>
+                    <div class="user-info">
+                        <div class="user-name">Alex Johnson</div>
+                        <div class="user-role">Administrator</div>
+                        <div class="user-status">
+                            <div class="status-dot online"></div>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="user-card">
+                    <div class="user-avatar">SM</div>
+                    <div class="user-info">
+                        <div class="user-name">Sam Martinez</div>
+                        <div class="user-role">Manager</div>
+                        <div class="user-status">
+                            <div class="status-dot online"></div>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="user-card">
+                    <div class="user-avatar">TW</div>
+                    <div class="user-info">
+                        <div class="user-name">Taylor Wilson</div>
+                        <div class="user-role">Developer</div>
+                        <div class="user-status">
+                            <div class="status-dot offline"></div>
+                            <span>Offline</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="user-card">
+                    <div class="user-avatar">JD</div>
+                    <div class="user-info">
+                        <div class="user-name">Jordan Davis</div>
+                        <div class="user-role">Designer</div>
+                        <div class="user-status">
+                            <div class="status-dot online"></div>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="user-card">
+                    <div class="user-avatar">RC</div>
+                    <div class="user-info">
+                        <div class="user-name">Riley Chen</div>
+                        <div class="user-role">Analyst</div>
+                        <div class="user-status">
+                            <div class="status-dot offline"></div>
+                            <span>Offline</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="user-card">
+                    <div class="user-avatar">KP</div>
+                    <div class="user-info">
+                        <div class="user-name">Kai Patel</div>
+                        <div class="user-role">Support</div>
+                        <div class="user-status">
+                            <div class="status-dot online"></div>
+                            <span>Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Reports Section -->
+        <section id="section-reports" class="section">
+            <div class="section-header">
+                <h1>Reports & Analytics</h1>
+                <p>Access and download detailed reports</p>
+            </div>
+            
+            <div class="reports-grid">
+                <div class="report-card">
+                    <div class="report-card-inner">
+                        <div class="report-front">
+                            <h3 class="report-title">Q2 Performance</h3>
+                            <p class="report-desc">Quarterly performance analysis with revenue breakdown and growth metrics.</p>
+                            <button class="btn btn-primary">Download</button>
+                        </div>
+                        <div class="report-back">
+                            <h3 class="report-title">Q2 Performance</h3>
+                            <div class="report-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">+24%</div>
+                                    <div class="stat-label">Growth</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">$2.4M</div>
+                                    <div class="stat-label">Revenue</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">8.7K</div>
+                                    <div class="stat-label">Users</div>
+                                </div>
+                            </div>
+                            <p class="report-desc">Generated on July 15, 2023</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="report-card">
+                    <div class="report-card-inner">
+                        <div class="report-front">
+                            <h3 class="report-title">User Engagement</h3>
+                            <p class="report-desc">Analysis of user behavior, retention rates, and feature adoption.</p>
+                            <button class="btn btn-primary">Download</button>
+                        </div>
+                        <div class="report-back">
+                            <h3 class="report-title">User Engagement</h3>
+                            <div class="report-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">64%</div>
+                                    <div class="stat-label">Retention</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">3.2min</div>
+                                    <div class="stat-label">Avg. Session</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">42%</div>
+                                    <div class="stat-label">Mobile</div>
+                                </div>
+                            </div>
+                            <p class="report-desc">Generated on July 10, 2023</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="report-card">
+                    <div class="report-card-inner">
+                        <div class="report-front">
+                            <h3 class="report-title">Financial Summary</h3>
+                            <p class="report-desc">Comprehensive financial report with expenses, revenue, and projections.</p>
+                            <button class="btn btn-primary">Download</button>
+                        </div>
+                        <div class="report-back">
+                            <h3 class="report-title">Financial Summary</h3>
+                            <div class="report-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value">$5.2M</div>
+                                    <div class="stat-label">Revenue</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">$3.1M</div>
+                                    <div class="stat-label">Expenses</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value">+18%</div>
+                                    <div class="stat-label">Profit</div>
+                                </div>
+                            </div>
+                            <p class="report-desc">Generated on July 5, 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Settings Section -->
+        <section id="section-settings" class="section">
+            <div class="section-header">
+                <h1>Settings & Preferences</h1>
+                <p>Customize your Nebula Network experience</p>
+            </div>
+            
+            <div class="settings-grid">
+                <div class="settings-nav">
+                    <div class="settings-option active">General</div>
+                    <div class="settings-option">Appearance</div>
+                    <div class="settings-option">Notifications</div>
+                    <div class="settings-option">Security</div>
+                    <div class="settings-option">Integrations</div>
+                </div>
+                
+                <div class="settings-content">
+                    <div class="setting-group">
+                        <h3 class="setting-title">Appearance</h3>
+                        
+                        <div class="toggle-group">
+                            <div class="toggle-text">
+                                <div class="toggle-title">Dark Mode</div>
+                                <div class="toggle-desc">Switch between light and dark themes</div>
+                            </div>
+                            <label class="toggle-label">
+                                <input type="checkbox" class="toggle-checkbox" id="dark-mode-toggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        
+                        <div class="toggle-group">
+                            <div class="toggle-text">
+                                <div class="toggle-title">Compact Layout</div>
+                                <div class="toggle-desc">Use a more compact interface layout</div>
+                            </div>
+                            <label class="toggle-label">
+                                <input type="checkbox" class="toggle-checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="setting-group">
+                        <h3 class="setting-title">Color Theme</h3>
+                        <p>Choose your preferred accent color</p>
+                        
+                        <div class="color-options">
+                            <div class="color-option primary active"></div>
+                            <div class="color-option accent"></div>
+                            <div class="color-option purple"></div>
+                            <div class="color-option amber"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="setting-group">
+                        <h3 class="setting-title">Notifications</h3>
+                        
+                        <div class="toggle-group">
+                            <div class="toggle-text">
+                                <div class="toggle-title">Email Notifications</div>
+                                <div class="toggle-desc">Receive updates via email</div>
+                            </div>
+                            <label class="toggle-label">
+                                <input type="checkbox" class="toggle-checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        
+                        <div class="toggle-group">
+                            <div class="toggle-text">
+                                <div class="toggle-title">Push Notifications</div>
+                                <div class="toggle-desc">Receive browser notifications</div>
+                            </div>
+                            <label class="toggle-label">
+                                <input type="checkbox" class="toggle-checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy Policy</a>
+                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Contact Us</a>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon">
+                    <i>f</i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i>t</i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i>in</i>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Nebula Network. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Theme toggle functionality
+        document.getElementById('theme-switch').addEventListener('change', function() {
+            if (this.checked) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            } else {
+                document.documentElement.removeAttribute('data-theme');
+            }
+        });
+
+        // Color theme switcher
+        document.querySelectorAll('.color-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.color-option').forEach(opt => {
+                    opt.classList.remove('active');
+                });
+                this.classList.add('active');
+                
+                // In a real implementation, you would update CSS variables here
+                // For this demo, we'll just log the selected color
+                console.log('Selected color:', this.className.split(' ')[1]);
+            });
+        });
+
+        // Settings navigation
+        document.querySelectorAll('.settings-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.settings-option').forEach(opt => {
+                    opt.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
